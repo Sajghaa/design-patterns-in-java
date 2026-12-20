@@ -62,4 +62,9 @@
 - **Shape:** `Subject` keeps a list of `Observer`s; `notify()` on change.
 - **Trade-off:** Notification order/error handling is tricky; memory leaks if observers aren't detached.
 
+### Prototype
+- **Problem:** Rebuilding near-identical objects at every call site duplicates field setup and drifts.
+- **Shape:** Object exposes `copy()`; configure one template, clone it on demand.
+- **Trade-off:** Deep vs shallow copy matters for mutable fields; overkill if construction is cheap.
+
 <!-- append new cards below in the same 3-line format -->
