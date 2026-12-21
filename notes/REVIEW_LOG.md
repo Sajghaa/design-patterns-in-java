@@ -68,3 +68,8 @@
 - **Trade-off:** Deep vs shallow copy matters for mutable fields; overkill if construction is cheap.
 
 <!-- append new cards below in the same 3-line format -->
+
+### Template Method
+- **Problem:** Same step order, differing details, copy-pasted across classes.
+- **Shape:** Base class `final` skeleton calling abstract hooks; subclasses fill hooks.
+- **Trade-off:** Inheritance couples subclass to base; use Strategy if you need runtime swap.
